@@ -1,3 +1,3 @@
-[Repositories:] (https://github.com/bedjan?tab=repositories)
+[Repositories] (https://github.com/bedjan?tab=repositories)
 
-[Gist:] (https://gist.github.com/bedjan)
+[Gist] (https://gist.github.com/bedjan)
