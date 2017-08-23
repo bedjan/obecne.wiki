@@ -1,3 +1,3 @@
-https://github.com/bedjan?tab=repositories
+<a href="https://github.com/bedjan?tab=repositories" target="_blank">Repositories bedjan</a>
 
-https://gist.github.com/bedjan
+<a href="https://gist.github.com/bedjan" target="_blank">Gist bedjan</a>
